@@ -36,3 +36,4 @@ Further information can be found on the [espressif webpage](https://docs.espress
 
 The device is a replacement of the pearl chain drive, mount it like shown on the picture:
 
+<pre><img src="images/device_mounted.png" width="1000px"></pre>
