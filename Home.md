@@ -36,4 +36,18 @@ Further information can be found on the [espressif webpage](https://docs.espress
 
 The device is a replacement of the pearl chain drive, mount it like shown on the picture:
 
-<pre><img src="images/device_mounted.png" width="1000px"></pre>
+![Device mounted](https://github.com/danieldownload/mysmartrollo/blob/main/images/device_mounted.png)
+
+## Device configuration ##
+
+1. Go to page „Setup“ and follow the setup instructions written on the page, left/right is used, depending if the device is mounted on left or right side of the blind. Different blinds have different rolling mechanisms, so you got to find out which setting is the right one for you :)
+
+- Sleep Mode sends the system into deep sleep between the up/down actions, set in the timer menu. The webinterface is not reachable while the device is sleeping
+
+- Factory reset brings your system back to factory state and removes all data
+
+2. Go to page „Timer“, set your time zone (check help link) and desired up/down times. The Blind will open and close by itself at those times
+
+- If you use the system with a battery or power bank, then the sleep mode function comes handy in order to save energy
+
+3. Go to page „Control“ in order to control the movement manually
