@@ -24,21 +24,21 @@ Flash command:
 
 Further information can be found on the [espressif webpage](https://docs.espressif.com/projects/esptool/en/latest/esp32/installation.html)
 
-## Wifi / network setup ##
+## Wifi / network setup
 
 1. Connect the blind motor via micro usb cable to power
-2. Search for wifi network „Blindsetup“ and connect, wifi password is „12345679“
+2. Use your phone or notebook and search for wifi network „Blindsetup“ and connect, wifi password is „12345679“
 3. Open the webinterface of the blind motor by opening the site „http://192.168.4.1/“
-3. Go to page „Wifi“ and put in you local wifi name and wifi password and press „Submit“, system restarts and connects to your local wifi and has now an ip from your local wifi
+3. Go to page „Wifi“ and put in you local wifi name and wifi password and press „Submit“, system restarts and connects to your local wifi network and has now an ip from your local wifi router, you can check the router setting to find out the ip
 4. Open the webinterface of the blind motor by opening the site http://[new Blind Motor IP]
 
-## How to mount the device ##
+## How to mount the device
 
 The device is a replacement of the pearl chain drive, mount it like shown on the picture:
 
 ![Device mounted](https://github.com/danieldownload/mysmartrollo/blob/main/images/device_mounted.png)
 
-## Device configuration ##
+## Device configuration
 
 1. Go to page „Setup“ and follow the setup instructions written on the page, left/right is used, depending if the device is mounted on left or right side of the blind. Different blinds have different rolling mechanisms, so you got to find out which setting is the right one for you :)
 
