@@ -44,7 +44,7 @@ The device is a replacement of the pearl chain drive, mount it like shown on the
 
 - Sleep Mode sends the system into deep sleep between the up/down actions, set in the timer menu. The webinterface is not reachable while the device is sleeping
 
-- Factory reset brings your system back to factory state and removes all data
+- Factory reset brings the system back to factory state and removes all data
 
 2. Go to page „Timer“, set your time zone (check help link) and desired up/down times. The Blind will open and close by itself at those times
 
