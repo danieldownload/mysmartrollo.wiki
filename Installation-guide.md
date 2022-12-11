@@ -20,7 +20,7 @@ Erase command:
 **esptool.py --port /dev/cu.usbserial-0001 erase_flash**
 
 Flash command:
-**esptool.py --port /dev/cu.usbserial-0001 write_flash 0x1000 boot.bin 0x8000 filesystem.bin 0x10000 firmware.bin**
+**esptool.py --port /dev/cu.usbserial-0001 write_flash 0x1000 boot.bin 0x8000 filesystem.bin 0x10000 firmware_[version].bin**
 
 Further information can be found on the [espressif webpage](https://docs.espressif.com/projects/esptool/en/latest/esp32/installation.html)
 
